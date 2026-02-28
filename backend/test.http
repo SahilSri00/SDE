@@ -1,0 +1,9 @@
+POST http://localhost:8080/api/equipment
+Content-Type: application/json
+
+{
+  "name": "Test Generator",
+  "status": "Inactive",
+  "lastCleanedDate": "2026-02-01",
+  "typeId": 1
+}
